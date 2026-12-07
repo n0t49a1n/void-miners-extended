@@ -5,7 +5,7 @@ local allowed_items = {
     ["copper-ore"] = true, ["uranium-ore"] = true,
     ["aluminum-ore"] = true, ["lead-ore"] = true, ["tin-ore"] = true,
     ["titanium-ore"] = true, ["tungsten-ore"] = true, ["zircon"] = true,
-    ["raw-imersite"] = true, ["raw-rare-metals"] = true,
+    ["kr-imersite"] = true, ["kr-rare-metal-ore"] = true,
     ["se-vulcanite"] = true, ["se-beryllium-ore"] = true,
     ["se-vitamelange"] = true, ["se-cryonite"] = true,
     ["se-methane-ice"] = true, ["se-water-ice"] = true,
@@ -15,7 +15,7 @@ local allowed_items = {
 }
 local allowed_fluids = {
     ["water"] = true, ["crude-oil"] = true, ["gas"] = true,
-    ["mineral-water"] = true, ["dirty-water"] = true,
+    ["kr-mineral-water"] = true, ["kr-dirty-water"] = true, ["kr-ammonia"] = true,
     ["se-methane-gas"] = true, ["ammonia"] = true,
 }
 
@@ -23,7 +23,9 @@ for name, recipe in pairs(data.raw.recipe) do
     local categories = recipe.categories or {}
     local is_void_mining_recipe = false
     for _, category in pairs(categories) do
-        if category:find("^void%-") then
+        -- Other mods use void-* categories for recipes unrelated to mining.
+        if category == "void-mining" or category:find("^void%-mining%-")
+            or category == "void-well-mining" or category:find("^void%-well%-mining%-") then
             is_void_mining_recipe = true
             break
         end

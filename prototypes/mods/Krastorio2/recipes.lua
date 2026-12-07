@@ -10,7 +10,7 @@ local raw_imersite = {
 	name = "void-mining-raw-imersite",
 	order = "n",
 	results = {
-		{name = "raw-imersite", amount = 2, type = "item"}
+		{name = "kr-imersite", amount = 2, type = "item"}
 	},
 	type = "recipe",
 	subgroup = "void-mining",
@@ -27,7 +27,7 @@ local raw_rare_metals = {
 	name = "void-mining-raw-rare-metals",
 	order = "o",
 	results = {
-		{name = "raw-rare-metals", amount = 2, type = "item"}
+		{name = "kr-rare-metal-ore", amount = 2, type = "item"}
 	},
 	type = "recipe",
 	subgroup = "void-mining",
@@ -47,7 +47,7 @@ local mineral_water = {
 	name = "void-well-mining-mineral-water",
 	order = "j",
 	results = {
-		{name = "mineral-water", amount = 10, type = "fluid"}
+		{name = "kr-mineral-water", amount = 10, type = "fluid"}
 	},
 	type = "recipe",
 	subgroup = "void-well-mining",
@@ -63,7 +63,7 @@ local dirty_water = {
 	name = "void-well-mining-dirty-water",
 	order = "k",
 	results = {
-		{name = "dirty-water", amount = 10, type = "fluid"}
+		{name = "kr-dirty-water", amount = 10, type = "fluid"}
 	},
 	type = "recipe",
 	subgroup = "void-well-mining",
@@ -160,7 +160,7 @@ local ammonia = {
 	name = "void-well-mining-ammonia",
 	order = "k",
 	results = {
-		{name = "ammonia", amount = 10, type = "fluid"}
+		{name = "kr-ammonia", amount = 10, type = "fluid"}
 	},
 	type = "recipe",
 	subgroup = "void-well-mining",

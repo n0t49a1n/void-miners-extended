@@ -1,4 +1,13 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.5.28
+Date: 07. 12. 2026
+  Bugfixes:
+    - Fix a startup error with Void Processing by limiting recipe cleanup to void mining and well recipes.
+    - Update resource outputs for compatibility with Krastorio 2.1.4.
+  Changes:
+    - Update minimum versions for Base, Space Age, Krastorio 2, and Space Exploration.
+
+---------------------------------------------------------------------------------------------------
 Version: 2.5.27
 Date: 08. 11. 2026
   Changes:
